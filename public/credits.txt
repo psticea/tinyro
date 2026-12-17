@@ -1,0 +1,27 @@
+Tiny Romania — map and terrain credits
+
+Relief and water body mask: Copernicus DEM GLO-90, WGS84 / EGM2008,
+3 arc seconds. Reprojected, filtered, normalized and combined with water masks.
+produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defence
+and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA;
+all rights reserved.
+https://copernicus-dem-90m.s3.amazonaws.com/readme.html
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+Border: StatSilk and geoBoundaries gbOpen, Romania ADM0, 2018,
+ROU-ADM0-16175383, CC BY 3.0. WGS84 vector, projected and rasterized.
+https://www.geoboundaries.org/  https://www.statsilk.com/maps/download-free-shapefile-maps
+https://creativecommons.org/licenses/by/3.0/
+
+Rivers, reservoirs, wetlands and woodland: © OpenStreetMap contributors.
+Geofabrik Romania extract 2026-12-16, WGS84 vector, Open Database License 1.0.
+The adapted OSM layer is available alongside this file as cover.png under
+the same license: 0 unclassified, 1 woods, 2 wetland, 3 still water,
+4 river, 5 main river, 6 Danube. Grid details in world.json.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://download.geofabrik.de/europe/romania.html
+
+Inputs acquired 2026-12-17. Exact URLs, tile names, SHA-256 hashes and
+processing steps: tools/sources.py, tools/sources.json and tools/terrain.py.
+The display is exaggerated and generalized. Not for navigation.

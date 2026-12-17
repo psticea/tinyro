@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+  THESIS: The first screen is a drive, never a menu.
+  OWN-WORLD: A red wooden car on a painted relief with ivory thumb pads in deep pine tracks.
+  STORY: Follow the ridge, unfold the same terrain from above, pick a new horizon.
+  FIRST VIEWPORT: Mountains ahead, car just below centre, compass and folded map in the top corners.
+  FORM: Full-bleed landscape with two independent, axis-shaped controls, as specified in the brief.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#a1d8ef">
+    <title>Tiny Romania</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body>
+    <canvas id="world" aria-label="Tiny Romania"></canvas>
+    <main id="hud" hidden>
+      <div id="compass" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <circle cx="24" cy="24" r="22" fill="#fff9e5" stroke="#fff" stroke-width="2"/>
+          <path d="M6 24h4m28 0h4M24 38v4" stroke="currentColor" stroke-width="2"/>
+          <path d="M21 12V6l6 6V6" stroke="currentColor" stroke-width="1.8" fill="none"/>
+          <path d="M24 14l6 12-6-2-6 2z" fill="#e24621"/>
+          <path d="M24 36l6-10-6 2-6-2z" fill="currentColor"/>
+        </svg>
+      </div>
+      <button id="toggle" aria-label="Map" aria-keyshortcuts="M">
+        <svg class="explore-only" viewBox="0 0 32 32">
+          <path d="M3 7l9-4 8 4 9-4v22l-9 4-8-4-9 4z" fill="#a6cd86"/>
+          <path d="M3 18l9-6 8 6 9-5v5l-9 6-8-7-9 6z" stroke="none" fill="#46acd1"/>
+          <path d="M12 4v20m8-16v20"/>
+        </svg>
+        <svg class="map-only" viewBox="0 0 32 32"><path d="M7 7l18 18M25 7L7 25"/></svg>
+      </button>
+      <div id="throttle" class="stick explore-only" role="slider" aria-label="Forward and reverse" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" aria-orientation="vertical" tabindex="0">
+        <i></i><b></b><i></i>
+      </div>
+      <div id="steer" class="stick explore-only" role="slider" aria-label="Steering" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+        <i></i><b></b><i></i>
+      </div>
+      <div id="labels" class="map-only"></div>
+      <svg id="marker" class="map-only" viewBox="0 0 38 38" aria-label="Your car">
+        <path d="M19 3L32 33 19 27 6 33Z" fill="#e6421f" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+      <div id="cross" class="map-only" hidden></div>
+      <div id="zoom" class="map-only">
+        <button id="plus" aria-label="Zoom in"><svg viewBox="0 0 32 32"><path d="M6 16h20M16 6v20"/></svg></button>
+        <button id="minus" aria-label="Zoom out"><svg viewBox="0 0 32 32"><path d="M6 16h20"/></svg></button>
+        <button id="fit" aria-label="Fit Romania"><svg viewBox="0 0 32 32"><path d="M5 12V5h7m8 0h7v7m0 8v7h-7m-8 0H5v-7"/></svg></button>
+      </div>
+      <div id="legend" class="map-only"><div id="scale"></div><a href="./credits.txt" target="_blank" rel="noopener">© OpenStreetMap · Copernicus · geoBoundaries</a></div>
+      <output id="inspect" hidden></output>
+    </main>
+    <p id="status" role="status">Tiny Romania</p>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

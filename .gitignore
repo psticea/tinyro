@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.venv/
+.geodata/
+__pycache__/
+test-results/
+playwright-report/
